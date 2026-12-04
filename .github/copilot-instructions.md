@@ -1,0 +1,1 @@
+When the user asks to create the basic Playwright test scaffold from this workspace, treat "create", "craete", and "create-pw" as aliases for that request. Add or replace the scaffold in the active or selected test file. Use a test title the user provides; otherwise use "Verify the page loaded". Do not apply this rule to unrelated create requests.
